@@ -18,7 +18,7 @@ CloudKit is built with microservices architecture:
 - **Message Queue:** RabbitMQ
 - **Database:** PostgreSQL (multi-tenant)
 - **Cache:** Redis
-- **Frontend:** Next.js 14
+- **Frontend:** Next.js 15
 - **Infrastructure:** Docker, Kubernetes
 
 ## Communication
